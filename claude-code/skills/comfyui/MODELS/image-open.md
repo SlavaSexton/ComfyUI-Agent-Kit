@@ -10,7 +10,7 @@ Part of the kit's per-model prompting reference. The routing table and the auto-
 - **Strengths:** native text rendering, photorealism via real camera/lens/film language, hex color control, multilingual.
 - **Avoid:** negative prompts NOT supported on any FLUX.1 version (may add the unwanted element); no named fonts (describe the style).
 - **Settings:** Schnell 1-4 steps / guidance ~3.0 / ~1MP; Dev 20-50 steps / guidance 1.5-5.0 / ~2MP; Pro/Ultra API. ComfyUI: FluxGuidance node, euler/simple typical.
-- **Source:** docs.bfl.ml ; node template `flux.md`.
+- **Source:** docs.bfl.ml.
 
 ### FLUX.2 (Black Forest Labs)
 - **Prompt style:** natural language OR JSON structured (natural for iteration, JSON for precise production control).
@@ -63,7 +63,7 @@ Part of the kit's per-model prompting reference. The routing table and the auto-
 - **Strengths:** outfit/background swaps, object add/remove, text editing (Max = best typography), character identity + style transfer.
 - **Avoid:** "don't" instructions (rephrase positively); stacking many complex edits; re-describing the whole image.
 - **Settings:** Dev open-weight (local); Pro/Max API.
-- **Source:** docs.bfl.ml ; node template `flux_edit.md`.
+- **Source:** docs.bfl.ml.
 
 ### Z-Image-Turbo (Tongyi / Alibaba)
 - **Prompt style:** natural-language descriptive, subject-first; no special token syntax. Optional LLM prompt-enhancement template in the repo.
@@ -80,7 +80,7 @@ Part of the kit's per-model prompting reference. The routing table and the auto-
 - **Strengths:** commercial-grade text in 26+ languages, posters/infographics/layouts, human realism (2512), natural textures.
 - **Avoid:** negatives accepted but inconsistent; long text passages degrade; contradictory styles confuse it.
 - **Settings:** base ~20+ steps, sampler euler or res_multistep, CFG 5-7 (text/production), 25-45 steps text-heavy; distilled 15 steps CFG 1.0; 8-step Lightning-LoRA at 8 steps; max prompt ~800 chars.
-- **Source:** docs.comfy.org/tutorials/image/qwen/qwen-image ; node template `qwen_image.md`.
+- **Source:** docs.comfy.org/tutorials/image/qwen/qwen-image.
 
 ### Qwen-Image-Edit (Alibaba)
 - **Prompt style:** surgical natural-language instructions, describe only the change.
@@ -106,7 +106,7 @@ Part of the kit's per-model prompting reference. The routing table and the auto-
   decode LogC3 with our OCIO `OCIOLogConvert(logc3)` then `OCIOColorSpace(Rec.709 -> ACEScg)` (Gear keeps the
   source primaries; ADVANCED.md has the tie-in). Source: huggingface.co/oumoumad/LumiPic ;
   github.com/oumad/LumiPic ; github.com/oumad/ComfyUI_Gear.
-- **Source:** docs.comfy.org/tutorials/image/qwen/qwen-image-edit ; node template `qwen_edit.md`.
+- **Source:** docs.comfy.org/tutorials/image/qwen/qwen-image-edit.
 
 ### SDXL (Stability)
 - **Prompt style:** natural language preferred (dual encoder), short comma tags work as hybrid.
